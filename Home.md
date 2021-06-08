@@ -1,35 +1,38 @@
 Welcome to the cobra wiki!
+
 < DOCTYPE html >
-< html  lang = " pt-br " >
+< html>
+<  lang = " pt-br " >
 < cabeça >
     < meta  charset = " UTF-8 " >
-    < meta  name = " viewport " content = " width = device-width, initial-scale = 1.0 " >
-    < meta  http-equiv = " Compatível com X-UA " content = " ie = edge " >
+    < meta = " viewport " content = " width = device-width; initial-scale = 1.0 " >;
+    < meta  http-equiv = " Compatível com w-br" content = " ie = edge " >;
     < title > Jogo da cobra </ title >
     
-    < script  adiar  src = " script.js " > </ script >
-</ head >
+    < script>< src = " script.js " > </ script >
+</ cabeça >
 < corpo >
-    < h1 > JOGO DE SERPENTE! </ h1 >
-    < canvas  id = " snake " width = " 512 " height = " 512 " > </ canvas >
-deixe  canvas  =  document . getElementById ( "cobra" ) ;  // criar elemento que irá rodar o jogo
+    < h1 > JOGO DA COBRA </ h1 >
+    < canvas  id = " cobra " width = " 512 " height = " 512 " > </canvas >
+deixe  canvas  =  document . getElementById ( "cobra" ) ;\\ criar elemento que irá rodar o jogo
 deixe  context  =  canvas . getContext ( "2d" ) ;  // ....
 let  box  =  32 ;
-deixe  cobra  =  [ ] ;  // criar cobrinha como lista, já que ela vai ser uma série de coordenadas, que quando pintadas, criam os quadradinhos
+deixe  cobra  =  [ ] ;  // criar cobra como lista, ela vai ser uma série de coordenadas, que quando pintadas, criam os quadradinhos
 cobra [ 0 ]  = {
-    x : 8  *  caixa ,
-    y : 8  *  caixa
+    x : 6  *  caixa ;
+    y : 6  *  caixa;
 }
-deixe  direção  =  "certo" ;
-deixe  comida  = {
-    x : matemática . floor ( Math . random ( )  *  15  +  1 )  *  box ,
-    y : matemática . floor ( Math . random ( )  *  15  +  1 )  *  box
+{
+dar  direção  =  "certo" ;
+dar  comida  = }{
+    x : matemática . floor ( Math . random (2)  *  15  +  1 )  *  box ,
+    y : matemática . floor ( Math . random (2)  *  15  +  1 )  *  box
 }
 
 function  criarBG ( ) {
     contexto . fillStyle  =  "verde claro " ;
     contexto . fillRect ( 0 ,  0 ,  16 * caixa ,  16 * caixa ) ;  // desenha o retângulo usando xeyea largura e altura setadas
-}
+}{
 
 function  criarCobrinha  ( ) {
     para ( i  =  0 ;  i  <  cobra . comprimento ;  i ++ ) {
