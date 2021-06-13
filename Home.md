@@ -1,18 +1,22 @@
 Welcome to the cobra wiki!
 
 < DOCTYPE html >
-< html>
+< html>;
 <  lang = " pt-br " >
+{
 < cabeça >
+
     < meta  charset = " UTF-8 " >
     < meta = " viewport " content = " width = device-width; initial-scale = 1.0 " >;
     < meta  http-equiv = " Compatível com w-br" content = " ie = edge " >;
     < title > Jogo da cobra </ title >
-    
+  
     < script>< src = " script.js " > </ script >
 </ cabeça >
+
 < corpo >
     < h1 > JOGO DA COBRA </ h1 >
+
     < canvas  id = " cobra " width = " 512 " height = " 512 " > </canvas >
 deixe  canvas  =  document . getElementById ( "cobra" ) ;\\ criar elemento que irá rodar o jogo
 deixe  context  =  canvas . getContext ( "2d" ) ;  // ....
@@ -21,8 +25,7 @@ deixe  cobra  =  [ ] ;  // criar cobra como lista, ela vai ser uma série de coo
 cobra [ 0 ]  = {
     x : 6  *  caixa ;
     y : 6  *  caixa;
-}
-{
+}{
 dar  direção  =  "certo" ;
 dar  comida  = }{
     x : matemática . floor ( Math . random (2)  *  15  +  1 )  *  box ,
@@ -95,8 +98,9 @@ function  iniciarJogo ( ) {
     }
 
     cobra . unshift ( newHead ) ;  // método unshift adiciona como primeiro quadradinho da cobrinha
-}
+}{
 
 deixe  jogo  =  setInterval ( iniciarJogo ,  100 )
 </ body >
 </ html >
+}
