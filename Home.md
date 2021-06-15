@@ -1,14 +1,20 @@
-! DOCTYPE html >
+<>index.html>canvas#snake
+ <DOCTYPE html >
 < html  lang = " en " >
 < cabeça >
     < meta  charset = " UTF-8 " >
-    < meta  name = " viewport " content = " width = device-width, initial-scale = 1.0 " >
-    < meta  http-equiv = " Compatível com X-UA " content = " ie = edge " >
-    < title > Jogo da cobra </ title >
+    < meta  name = " viewport " content = " width = device.width, initial-scale = 1.0 " >
+    < meta  http-equiv = " X_UA-compatible"" content = " ie = edge " >
+    < title > Jogo da Serpente </ title >
     < link  rel = " stylesheet " href = " style.css " >
-    < script  adiar  src = " script.js " > </ script >
+    < script  defer  src = " script.js " > </ script >
+    <tittle>Snake Game</tittle>
 </ head >
 < corpo >
+<canvas> id="snake"width="512"height="512"</canvas>
+</head>
+</corpo>
+
     < h1 > JOGO DE SERPENTE! </ h1 >
     < canvas  id = " snake " width = " 512 " height = " 512 " > </ canvas >
 deixe  canvas  =  document . getElementById ( "cobra" ) ;  // criar elemento que irá rodar o jogo
